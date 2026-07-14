@@ -1,0 +1,5 @@
+feature_set,model,LOOCV_AUC,LOOCV_accuracy
+baseline,RandomForest,0.25520833333333337,0.4642857142857143
+baseline,XGBoost,0.453125,0.5
+delta,RandomForest,0.4635416666666666,0.5357142857142857
+delta,XGBoost,0.39583333333333337,0.5
